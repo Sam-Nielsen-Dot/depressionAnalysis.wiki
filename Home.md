@@ -25,7 +25,7 @@ Id of the model used to classify the text. An int between 0 and 95
 
 Refer to the chart below for the various datasets and accuracies each model was trained on. 31 is the default model as it performs consistently higher in real world application'
 
-![](https://ibb.co/Wcy21RB)
+![](https://i.ibb.co/y8yQJxg/depression-Analysis-model-Graph.png)
 
 **Classifier**
 
